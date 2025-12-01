@@ -1,0 +1,17 @@
+# =========================================================
+# NS-FinalProject Requirements
+# Flask + Cassandra + Pandas Environment
+# =========================================================
+
+Flask>=3.0,<4.0
+Jinja2>=3.1
+Werkzeug>=3.0
+itsdangerous>=2.1
+click>=8.1
+
+# Cassandra database driver
+cassandra-driver>=3.29
+
+# Data processing
+pandas>=1.2
+numpy>=1.20
